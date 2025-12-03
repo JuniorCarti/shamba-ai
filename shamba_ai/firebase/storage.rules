@@ -1,0 +1,20 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    match /user_uploads/{userId}/{allPaths=**} {
+      allow read, write: if isSignedIn()
+        && request.auth.uid == userId
+        && request.resource.size < 5 * 1024 * 1024 // 5 MB cap for free tier
+        && request.time < timestamp.date(2100, 1, 1);
+    }
+
+    match /public/{fileName} {
+      allow read;
+      allow write: if false;
+    }
+  }
+}

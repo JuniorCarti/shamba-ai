@@ -1,0 +1,46 @@
+# Flutter & Dart
+build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+.dart_tool/
+.pub-cache/
+
+# IntelliJ & VS Code
+.idea/
+.vscode/
+*.iml
+
+# Generated files
+lib/generated/
+lib/l10n/generated/
+assets/generated/
+web/generated/
+
+# Firebase secrets
+**/google-services.json
+**/GoogleService-Info.plist
+firebase/*.secrets.json
+.env
+
+# Android
+android/.gradle/
+android/local.properties
+android/app/debug.keystore
+
+# iOS / macOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/flutter_export_environment.sh
+macos/Pods/
+macos/.generated/
+DerivedData/
+
+# Coverage
+coverage/
+
+# Misc
+*.log
+.DS_Store

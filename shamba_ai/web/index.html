@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHAMBA AI</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="description" content="SHAMBA AI progressive farming assistant" />
+  <script defer src="main.dart.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('firebase-messaging-sw.js');
+      });
+    }
+  </script>
+</head>
+<body>
+  <noscript>Please enable JavaScript to run this application.</noscript>
+  <div id="flutter-host"></div>
+</body>
+</html>

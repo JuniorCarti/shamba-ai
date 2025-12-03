@@ -1,0 +1,3 @@
+// Placeholder Xcode project file. Run `flutter create .` inside the shamba_ai
+// directory to regenerate a fully working Runner.xcodeproj tailored to your
+// installed Flutter SDK.

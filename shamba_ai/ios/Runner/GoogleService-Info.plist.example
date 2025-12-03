@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>GOOGLE_APP_ID</key>
+    <string>1:1234567890:ios:abcdef</string>
+    <key>FIREBASE_APP_ID</key>
+    <string>1:1234567890:ios:abcdef</string>
+    <key>GCM_SENDER_ID</key>
+    <string>1234567890</string>
+    <key>API_KEY</key>
+    <string>replace-with-ios-api-key</string>
+    <key>PROJECT_ID</key>
+    <string>shamba-ai</string>
+    <key>BUNDLE_ID</key>
+    <string>com.shambaai.app</string>
+</dict>
+</plist>
